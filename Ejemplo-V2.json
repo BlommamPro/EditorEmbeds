@@ -1,0 +1,116 @@
+{
+  "flags": 32768,
+  "components": [
+    {
+      "type": 17,
+      "accent_color": 8154354,
+      "spoiler": false,
+      "components": [
+        {
+          "type": 9,
+          "components": [
+            {
+              "type": 10,
+              "content": "## 🚀 Suggestions Bot estrena su nuevo panel"
+            },
+            {
+              "type": 10,
+              "content": "¿Quieres ver cómo quedaría una sugerencia antes de publicarla? Ahora puedes probar el diseño, cambiar los colores y ajustar el modo chat desde **`/panel`**.\n\nTu servidor conserva sus ajustes. **No hace falta repetir `/setup`.**"
+            }
+          ],
+          "accessory": {
+            "type": 11,
+            "media": {
+              "url": "https://estrellastudios-dev.github.io/assets/img/bots/suggestions.png"
+            }
+          }
+        },
+        {
+          "type": 14,
+          "divider": true,
+          "spacing": 1
+        },
+        {
+          "type": 10,
+          "content": "**<:DevIcon:984583890201083964> Un solo comando para administrar el servidor**\n> `/panel` reúne las funciones de `/config`, `/custom-embed` y `/toggle-chat`. Retiramos esos tres comandos. Ahora puedes consultar los canales, el idioma y los roles del staff en un solo lugar."
+        },
+        {
+          "type": 10,
+          "content": "**<:TModIcon:984582857110478918> Vista previa privada**\n> Alterna entre **Pendiente**, **Aceptada** y **Denegada** sin publicar mensajes en el canal. Tienes 10 minutos para probar cambios. Solo se aplican al pulsar **Guardar**."
+        },
+        {
+          "type": 10,
+          "content": "**<:TModIcon:984582857110478918> Un diseño propio para tu comunidad**\n> Elige un color para cada estado. Personaliza el título de las nuevas sugerencias, el encabezado, el pie y el mensaje adicional. Para la miniatura, elige el avatar del autor, el icono del servidor o ninguna imagen."
+        },
+        {
+          "type": 10,
+          "content": "**<:TModIcon:984582857110478918> Chat, hilos y mensajes privados**\n> Activa o desactiva cada función por separado. Por ejemplo, puedes abrir un hilo por sugerencia y desactivar los mensajes privados al autor cuando el staff tome una decisión."
+        },
+        {
+          "type": 10,
+          "content": "**<:TModIcon:984582857110478918> Tiempo de espera configurable**\n> Elige cuánto debe esperar cada usuario entre sugerencias, desde **0 segundos hasta 24 horas**. El límite se comparte entre `/sugerir` y el modo chat. Usa **0** para desactivarlo."
+        },
+        {
+          "type": 10,
+          "content": "**<:warning:1570838278905528402> Limpieza automática del canal**\n> Si alguien escribe otra sugerencia antes de tiempo, el bot elimina ese mensaje y muestra cuándo podrá volver a intentarlo. El aviso desaparece a los **5 segundos**."
+        },
+        {
+          "type": 10,
+          "content": "**<:info:1570833769647308811> Panel en español e inglés**\n> El panel usa el idioma que hayas seleccionado en `/setup`. Los administradores también pueden gestionar los roles del equipo con `/setup-staff` sin necesidad de votar."
+        },
+        {
+          "type": 10,
+          "content": "**<:VIPIcon:984582940606492742> ¿Qué requiere un voto?**\n> Consultar la configuración y probar las vistas previas es gratis. Para editar y guardar, pulsa **Votar** y después **Verificar voto** en Discord. Puedes continuar sin cerrar el panel. Tus ajustes se conservan cuando el voto caduca."
+        },
+        {
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://i.imgur.com/E4rad5y.png"
+              }
+            }
+          ]
+        },
+        {
+          "type": 10,
+          "content": "-# Suggestions Bot • Abre /panel y prueba los tres estados de una sugerencia."
+        }
+      ]
+    },
+    {
+      "type": 1,
+      "components": [
+        {
+          "type": 2,
+          "style": 5,
+          "url": "https://estrellastudios-dev.github.io/bots/suggestions/commands.html",
+          "disabled": false,
+          "label": "Ver comandos",
+          "emoji": {
+            "id": "984583629156012112",
+            "name": "BotIcon",
+            "animated": false
+          }
+        },
+        {
+          "type": 2,
+          "style": 5,
+          "url": "https://discolisting.com/bot/suggestions-bot/vote",
+          "disabled": false,
+          "label": "Votar en DiscoListing",
+          "emoji": {
+            "id": "984583951064633375",
+            "name": "PartyIcon",
+            "animated": false
+          }
+        }
+      ]
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "username": "Actualizaciones y Cambios de los bots",
+  "avatar_url": "https://cdn.discordapp.com/avatars/1572285161997860955/15ad7f98028ea0804e15d9e61c447ba5.png?size=512"
+}

@@ -1,0 +1,10 @@
+/anuncio.json
+/Original/
+.env*
+*.dpapi
+*.lock
+*.jsonl
+plantillas.json
+*.tmp
+*.log
+node_modules/

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudio · Editor de embeds</title><link rel="stylesheet" href="/estilo.css">
+<script defer src="/v2.js"></script><script defer src="/bloques.js"></script><script defer src="/modelo.js"></script><script defer src="/editor.js"></script></head>
+<body>
+<header><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#83efd0"/><path d="M8 10h20v13H17l-6 5v-5H8z" fill="#152321"/><path d="M12 15h12m-12 4h7" stroke="#83efd0" stroke-width="2"/></svg>Estudio <span>Embeds</span></div>
+<nav><button id="nuevo">＋ Nuevo</button><button id="library">Plantillas</button><button id="history">Historial</button><button id="json">{ } JSON</button></nav>
+<div class="flex"><button id="save">Guardar</button><button id="publish" class="primary">Enviar a Discord ↗</button></div></header>
+<div class="workspace">
+<section class="pane left">
+<div class="row"><h1>Editar mensaje</h1><div class="flex"><button id="undo" title="Deshacer">↶</button><button id="redo" title="Rehacer">↷</button></div></div>
+<button id="dest" class="dest">Conectar webhook</button>
+<div id="editor"></div>
+</section>
+<section class="pane right">
+<div class="row"><h1>Vista previa</h1><div class="flex"><button id="mobile">Móvil</button><button id="light">Modo claro</button></div></div>
+<div id="stage"><div class="channel"><b>#</b> anuncios <span>VISTA PREVIA</span></div>
+<div id="preview"></div></div>
+</section></div>
+<footer><span id="status" role="status"></span><span id="count"></span></footer>
+<dialog id="modal"><div class="row"><h1 id="heading"></h1><button id="close" aria-label="Cerrar">✕</button></div><div id="body"></div><div id="error" role="alert"></div><div class="flex" id="actions"></div></dialog>
+</body></html>
